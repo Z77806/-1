@@ -1,0 +1,23 @@
+{
+  "short_name": "SPELLVERSE - Taproots Wizards",
+  "name": "SPELLVERSE - Taproots Wizards",
+  "description": "Showcase of the most exciting quest & mission from the Taproots Wizards community.",
+  "start_url": "/",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon_192.png?v=d7798dcd",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon_512.png?v=d7798dcd",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "display": "fullscreen"
+}

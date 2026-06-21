@@ -1,0 +1,93 @@
+{"frames": {
+
+"circle-glow.png":
+{
+	"frame": {"x":375,"y":594,"w":73,"h":73},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":73,"h":73},
+	"sourceSize": {"w":73,"h":73},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"flash.png":
+{
+	"frame": {"x":2,"y":2,"w":388,"h":386},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":388,"h":386},
+	"sourceSize": {"w":388,"h":386},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"flower-a.png":
+{
+	"frame": {"x":2,"y":398,"w":114,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":114,"h":314},
+	"sourceSize": {"w":114,"h":314},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"flower-b.png":
+{
+	"frame": {"x":2,"y":722,"w":103,"h":271},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":103,"h":271},
+	"sourceSize": {"w":103,"h":271},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"flower-c.png":
+{
+	"frame": {"x":126,"y":398,"w":117,"h":247},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":117,"h":247},
+	"sourceSize": {"w":117,"h":247},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"octagon.png":
+{
+	"frame": {"x":253,"y":398,"w":187,"h":186},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":187,"h":186},
+	"sourceSize": {"w":187,"h":186},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"smoke.png":
+{
+	"frame": {"x":115,"y":722,"w":251,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":251,"h":250},
+	"sourceSize": {"w":251,"h":250},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"triangle.png":
+{
+	"frame": {"x":253,"y":594,"w":112,"h":86},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":112,"h":86},
+	"sourceSize": {"w":112,"h":86},
+	"anchor": {"x":0.5,"y":0.5}
+},
+"wave-thin.png":
+{
+	"frame": {"x":376,"y":677,"w":125,"h":125},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":125},
+	"sourceSize": {"w":125,"h":125},
+	"anchor": {"x":0,"y":0}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "sprites.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:e3e95a3f166829abd224b61b04f79c39:8b2a7c4be2c358028b8921c819bc1609:1eabdf11f75e3a4fe3147baf7b5be24b$"
+}
+}
